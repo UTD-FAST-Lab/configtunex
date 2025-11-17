@@ -23,13 +23,17 @@ Table of Contents
 # ConfigTuneX
 
 ConfigTuneX, a novel rule-based machine learning approach that optimizes configuration settings in static program verification tools through composite FOLD-SE rules.
-Supplemental artifacts for the results can be downloaded from [here](https://doi.org/10.5281/zenodo.17371802)
+Artifacts for the results can be downloaded from [here](https://doi.org/10.5281/zenodo.17371802)
 
 Prerequisites
 =================
 This application is written for ```Python=3.11.10```. All requirements are listed in ```requirements.txt```, and they are installed by pip with the following command.
 ```bash
 pip install -r requirements.txt
+```
+Next, you will have to download the artifacts (configtunex_artifact.tgz) from [here](https://doi.org/10.5281/zenodo.17371802) and decompress it with the following command.
+```bash
+tar -xvzf configtunex_artifact.tgz
 ```
 
 Usage
