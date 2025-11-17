@@ -23,7 +23,7 @@ Table of Contents
 # ConfigTuneX
 
 ConfigTuneX, a novel rule-based machine learning approach that optimizes configuration settings in static program verification tools through composite FOLD-SE rules.
-Results of the ConfigTuneX is [here](_results/README.md). Supplemental artifacts for the results can be downloaded from [here](#artifact)
+Supplemental artifacts for the results can be downloaded from [here](https://doi.org/10.5281/zenodo.17371802)
 
 Prerequisites
 =================
